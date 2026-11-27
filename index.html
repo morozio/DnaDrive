@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DNA Drive – DNA data storage news and genetic privacy guides</title>
-<meta name="description" content="Plain-language updates on storing data in DNA, plus practical guides to protecting your own genetic data. Free newsletter.">
+<meta name="description" content="Plain-language updates on storing data in DNA, plus practical guides to protecting your own genetic data.">
 <meta property="og:title" content="DNA Drive">
 <meta property="og:description" content="DNA data storage news and genetic privacy guides, in plain language.">
 <meta property="og:type" content="website">
@@ -62,6 +62,8 @@ input[type=email]{flex:1 1 14rem;font:inherit;font-size:1rem;padding:.7rem .8rem
 input[type=email]:focus{border-color:var(--teal)}
 button{font-family:var(--display);font-weight:700;font-size:1rem;padding:.7rem 1.3rem;border:0;border-radius:4px;background:var(--teal);color:#fff;cursor:pointer}
 button:hover{background:var(--teal-dark)}
+.btn{display:inline-block;font-family:var(--display);font-weight:700;font-size:1rem;padding:.7rem 1.3rem;border-radius:4px;background:var(--teal);color:#fff;text-decoration:none}
+.btn:hover{background:var(--teal-dark)}
 .fine{font-size:.85rem;color:var(--muted);margin:.75rem 0 0}
 
 /* two tracks */
@@ -89,13 +91,18 @@ footer{background:var(--ink);color:#B9C7D6;padding:2rem 0;font-size:.95rem}
 footer a{color:#fff}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
 </style>
+<!-- Vercel Web Analytics -->
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#">DNA<span>Drive</span></a>
-    <nav><a href="#storage">Storage</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a></nav>
+    <nav><a href="#storage">Storage</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
 
@@ -103,7 +110,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
 <section class="hero">
   <div class="wrap">
     <h1>Data is moving into DNA. So is your privacy.</h1>
-    <p class="lede">DNA Drive is a free newsletter in plain language. We follow the companies learning to store data in synthetic DNA, and we show you how to protect the DNA you already shared.</p>
+    <p class="lede">DNA Drive is an independent information site, written in plain language. We follow the companies learning to store data in synthetic DNA, and we explain how to protect the DNA you already shared.</p>
 
     <div class="strand" aria-label="Example: the word DNA written as DNA bases">
       <figure>
@@ -120,21 +127,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
       </figure>
     </div>
 
-    <form class="signup" id="signup" action="https://formspree.io/f/mwlojvkp" method="POST">
-      <h2>Get the next issue</h2>
-      <p>One short email a week. Unsubscribe any time.</p>
-      <fieldset>
-        <legend>What do you want to read?</legend>
-        <label class="check"><input type="checkbox" name="interest" value="storage" checked> DNA data storage news</label>
-        <label class="check"><input type="checkbox" name="interest" value="privacy" checked> Genetic privacy guides</label>
-      </fieldset>
-      <div class="row">
-        <label for="email" style="position:absolute;left:-9999px">Email address</label>
-        <input id="email" type="email" name="email" placeholder="you@example.com" required autocomplete="email">
-        <button type="submit">Subscribe</button>
-      </div>
-      <p class="fine">We only use your email to send DNA Drive. See our <a href="/privacy.html">privacy policy</a>.</p>
-    </form>
+    <div class="signup" id="contact">
+      <h2>Get in touch</h2>
+      <p>Questions, corrections, or a story we should cover? Send us an email.</p>
+      <a class="btn" href="mailto:hello@dnadrive.org">hello@dnadrive.org</a>
+      <p class="fine">We only use your email to reply. See our <a href="/privacy.html">privacy policy</a>.</p>
+    </div>
   </div>
 </section>
 
@@ -169,9 +167,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
   <div class="wrap">
     <h2>Questions</h2>
     <details><summary>Can I actually store my files in DNA today?</summary><p>Not at home. Early services target large organizations that need long-term archives. We explain what is real and what is still lab research.</p></details>
-    <details><summary>Is DNA Drive a storage product?</summary><p>No. It is an independent information site and newsletter. We do not sell storage or genetic tests.</p></details>
+    <details><summary>Is DNA Drive a storage product?</summary><p>No. It is an independent information site. We do not sell storage or genetic tests.</p></details>
     <details><summary>Who is this for?</summary><p>Curious readers, IT and storage professionals, students, and anyone who has taken a DNA test.</p></details>
-    <details><summary>How much does it cost?</summary><p>The newsletter is free.</p></details>
+    <details><summary>How much does it cost?</summary><p>The site is free to read.</p></details>
   </div>
 </section>
 </main>
