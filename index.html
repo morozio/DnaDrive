@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DNA Drive – DNA data storage news and genetic privacy guides</title>
+<meta name="description" content="Plain-language updates on storing data in DNA, plus practical guides to protecting your own genetic data. Free newsletter.">
+<meta property="og:title" content="DNA Drive">
+<meta property="og:description" content="DNA data storage news and genetic privacy guides, in plain language.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mist:#EEF3F7; --paper:#FFFFFF; --ink:#10233B; --muted:#4A5B70;
+  --teal:#0F766E; --teal-dark:#0B5A54; --amber:#E0A100; --line:#CBD6E2;
+  --display:'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif;
+  --body:'Source Serif 4',Georgia,'Times New Roman',serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--mist);color:var(--ink);font-family:var(--body);font-size:1.125rem;line-height:1.65}
+a{color:var(--teal-dark)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+header.top{padding:1.25rem 0}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center}
+.brand{font-family:var(--display);font-weight:800;font-size:1.35rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.brand span{color:var(--teal)}
+nav a{font-family:var(--display);font-weight:500;font-size:1rem;margin-left:1.5rem;text-decoration:none;color:var(--ink)}
+nav a:hover{text-decoration:underline}
+
+/* hero */
+.hero{padding:3.5rem 0 4rem}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.04;letter-spacing:-.03em;margin:0 0 1.25rem;max-width:15ch}
+.lede{max-width:38rem;color:var(--muted);margin:0 0 2rem}
+.strand{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.75rem 2rem;margin:0 0 2.5rem}
+.strand figure{margin:0}
+.strand figcaption{font-family:var(--display);font-size:.9rem;color:var(--muted);margin-top:.35rem;max-width:22rem}
+.word{font-family:var(--display);font-weight:800;font-size:2.2rem;line-height:1}
+.bases{display:flex;gap:.2rem}
+.base{width:2.1rem;height:2.6rem;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:1.25rem;color:#fff;border-radius:3px;opacity:1}
+.A{background:#0F766E}.C{background:#1D4E89}.G{background:#B7791F}.T{background:#9B2C4F}
+.arrow{font-family:var(--display);font-size:2rem;color:var(--muted);padding-bottom:.35rem}
+@media (prefers-reduced-motion:no-preference){
+  .base{opacity:0;animation:pop .35s ease forwards;animation-delay:calc(var(--i)*90ms + .3s)}
+  @keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+}
+
+/* signup */
+.signup{background:var(--paper);border:2px solid var(--ink);border-radius:6px;padding:1.5rem;max-width:36rem}
+.signup h2{font-family:var(--display);font-size:1.25rem;margin:0 0 .25rem}
+.signup p{margin:0 0 1rem;font-size:1rem;color:var(--muted)}
+fieldset{border:0;padding:0;margin:0 0 1rem}
+legend{font-family:var(--display);font-weight:500;font-size:.95rem;padding:0;margin-bottom:.4rem}
+.check{display:flex;gap:.6rem;align-items:flex-start;font-size:1rem;margin:.3rem 0}
+.check input{margin-top:.4rem;accent-color:var(--teal)}
+.row{display:flex;gap:.6rem;flex-wrap:wrap}
+input[type=email]{flex:1 1 14rem;font:inherit;font-size:1rem;padding:.7rem .8rem;border:2px solid var(--line);border-radius:4px;background:#fff;color:var(--ink)}
+input[type=email]:focus{border-color:var(--teal)}
+button{font-family:var(--display);font-weight:700;font-size:1rem;padding:.7rem 1.3rem;border:0;border-radius:4px;background:var(--teal);color:#fff;cursor:pointer}
+button:hover{background:var(--teal-dark)}
+.fine{font-size:.85rem;color:var(--muted);margin:.75rem 0 0}
+
+/* two tracks */
+.tracks{display:grid;grid-template-columns:1.15fr 1fr}
+.track{padding:3.5rem 0}
+.track .in{padding:0 2rem;max-width:34rem}
+.track.store{background:var(--ink);color:#EAF1F8}
+.track.store .in{margin-left:auto}
+.track.priv{background:var(--paper)}
+h2.t{font-family:var(--display);font-weight:800;font-size:clamp(1.7rem,3.5vw,2.4rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 1rem}
+.track ul{padding-left:1.1rem;margin:1rem 0 0}
+.track li{margin-bottom:.7rem}
+.store a{color:#8fe0d6}
+.src{font-size:.9rem;opacity:.8}
+@media (max-width:48rem){.tracks{grid-template-columns:1fr}.track .in{margin:0 auto;padding:0 1.5rem}}
+
+/* faq + footer */
+.faq{padding:3.5rem 0}
+.faq h2{font-family:var(--display);font-size:1.8rem;margin:0 0 1rem}
+details{border-top:1px solid var(--line);padding:.9rem 0;max-width:42rem}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-family:var(--display);font-weight:500;cursor:pointer}
+details p{margin:.6rem 0 0;color:var(--muted)}
+footer{background:var(--ink);color:#B9C7D6;padding:2rem 0;font-size:.95rem}
+footer a{color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">DNA<span>Drive</span></a>
+    <nav><a href="#storage">Storage</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <h1>Data is moving into DNA. So is your privacy.</h1>
+    <p class="lede">DNA Drive is a free newsletter in plain language. We follow the companies learning to store data in synthetic DNA, and we show you how to protect the DNA you already shared.</p>
+
+    <div class="strand" aria-label="Example: the word DNA written as DNA bases">
+      <figure>
+        <div class="word" aria-hidden="true">DNA</div>
+      </figure>
+      <div class="arrow" aria-hidden="true">&rarr;</div>
+      <figure>
+        <div class="bases" aria-hidden="true">
+          <span class="base C" style="--i:0">C</span><span class="base A" style="--i:1">A</span><span class="base C" style="--i:2">C</span><span class="base A" style="--i:3">A</span>
+          <span class="base C" style="--i:4">C</span><span class="base A" style="--i:5">A</span><span class="base T" style="--i:6">T</span><span class="base G" style="--i:7">G</span>
+          <span class="base C" style="--i:8">C</span><span class="base A" style="--i:9">A</span><span class="base A" style="--i:10">A</span><span class="base C" style="--i:11">C</span>
+        </div>
+        <figcaption>The word “DNA” as 12 DNA bases, using a simplified code (A=00, C=01, G=10, T=11). Real systems add error correction.</figcaption>
+      </figure>
+    </div>
+
+    <form class="signup" id="signup" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <h2>Get the next issue</h2>
+      <p>One short email a week. Unsubscribe any time.</p>
+      <fieldset>
+        <legend>What do you want to read?</legend>
+        <label class="check"><input type="checkbox" name="interest" value="storage" checked> DNA data storage news</label>
+        <label class="check"><input type="checkbox" name="interest" value="privacy" checked> Genetic privacy guides</label>
+      </fieldset>
+      <div class="row">
+        <label for="email" style="position:absolute;left:-9999px">Email address</label>
+        <input id="email" type="email" name="email" placeholder="you@example.com" required autocomplete="email">
+        <button type="submit">Subscribe</button>
+      </div>
+      <p class="fine">We only use your email to send DNA Drive. See our <a href="/privacy.html">privacy policy</a>.</p>
+    </form>
+  </div>
+</section>
+
+<section class="tracks">
+  <div class="track store" id="storage">
+    <div class="in">
+      <h2 class="t">Storage: the archive that fits in a drop of water</h2>
+      <p>DNA is far denser than tape or disk and needs no power to keep. Companies are now turning the idea into products, aimed at archives of data that is rarely read.</p>
+      <ul>
+        <li>Atlas Data Storage announced its first commercial offering, claiming 60 PB in 60 cubic inches.</li>
+        <li>Biomemory launched DNA Shield in October 2026, a managed service for protecting sensitive data.</li>
+        <li>Skeptics note that reading and writing are still slow and costly compared with tape.</li>
+      </ul>
+      <p class="src">Sources: company announcements and trade press, 2026.</p>
+    </div>
+  </div>
+  <div class="track priv" id="privacy">
+    <div class="in">
+      <h2 class="t">Privacy: who holds your genetic data?</h2>
+      <p>Millions of people sent DNA samples to consumer testing companies. The 23andMe bankruptcy in 2025 made many ask what happens to that data next.</p>
+      <ul>
+        <li>States keep passing genetic privacy laws. Connecticut’s amendments took effect on October 1, 2026.</li>
+        <li>Your DNA also reveals things about your relatives, so one person’s choice affects others.</li>
+        <li>We publish step-by-step guides for deleting your data and reading privacy policies.</li>
+      </ul>
+      <p class="src">General information, not legal advice.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Can I actually store my files in DNA today?</summary><p>Not at home. Early services target large organizations that need long-term archives. We explain what is real and what is still lab research.</p></details>
+    <details><summary>Is DNA Drive a storage product?</summary><p>No. It is an independent information site and newsletter. We do not sell storage or genetic tests.</p></details>
+    <details><summary>Who is this for?</summary><p>Curious readers, IT and storage professionals, students, and anyone who has taken a DNA test.</p></details>
+    <details><summary>How much does it cost?</summary><p>The newsletter is free.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>&copy; <span id="yr">2026</span> DNA Drive. Independent and not affiliated with any DNA testing or storage company.</div>
+    <div><a href="/privacy.html">Privacy</a> &nbsp;|&nbsp; <a href="mailto:hello@dnadrive.org">hello@dnadrive.org</a></div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
